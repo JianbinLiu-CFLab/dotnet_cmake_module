@@ -99,7 +99,7 @@ function(add_dotnet_test _TARGET_NAME)
   endif()
 
   ament_add_test(
-    ${name}_test
+    ${_TARGET_NAME}_test
     GENERATE_RESULT_FOR_RETURN_CODE_ZERO
     WORKING_DIRECTORY ${CURRENT_TARGET_BINARY_DIR}/${_TARGET_NAME}
     COMMAND dotnet test "${CURRENT_TARGET_BINARY_DIR}/${_TARGET_NAME}/${_TARGET_NAME}_${CSBUILD_CSPROJ}"
