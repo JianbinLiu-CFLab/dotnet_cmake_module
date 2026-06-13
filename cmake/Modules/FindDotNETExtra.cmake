@@ -68,13 +68,13 @@ function(add_dotnet_test _TARGET_NAME)
   )
 
   set(XUNIT_INCLUDE_REFERENCES
-    "Microsoft.NET.Test.Sdk=15.9.0"
-    "xunit=2.4.1"
-    "xunit.runner.visualstudio=2.4.1"
+    "Microsoft.NET.Test.Sdk=18.6.0"
+    "xunit=2.9.3"
+    "xunit.runner.visualstudio=2.8.2"
   )
   set(NUNIT_INCLUDE_REFERENCES
-    "nunit=3.11.0"
-    "NUnit3TestAdapter=3.11.0"
+    "nunit=3.14.0"
+    "NUnit3TestAdapter=4.6.0"
   )
 
   csharp_add_project(${_TARGET_NAME}
